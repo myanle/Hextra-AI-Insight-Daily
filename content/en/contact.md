@@ -4,19 +4,17 @@ type: page
 sidebar:
   exclude: true
 ---
-# Get in Touch
+# Contact Me
 
-I'd love to hear from you! If you've got any questions, collaboration ideas, or need support, feel free to reach out.
-
-I promise to get back to your emails ASAP.
+Got questions, collaboration ideas, or need some support? Don't hesitate to reach out! I'm always keen to hear your thoughts and suggestions. You can bet I'll get back to your emails ASAP.
 
 ---
 
-## **How to Reach Me**
+## **Contact Info**
 
 *   **Email:**
     *   [764165941@qq.com](mailto:764165941@qq.com)
 
 *   **Office Hours:**
-    *   My office hours are Monday to Friday, 9:00 AM to 6:00 PM (GMT+8).
-    *   Weekends and public holidays are chill time! 🥳
+    *   Monday to Friday, 9:00 AM - 6:00 PM (GMT+8)
+    *   (Closed on weekends and public holidays)
