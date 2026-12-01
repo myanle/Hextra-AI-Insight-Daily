@@ -6,15 +6,16 @@ sidebar:
 ---
 # Contact Me
 
-Got questions, collaboration ideas, or need some support? Don't hesitate to reach out! I'm always keen to hear your thoughts and suggestions. You can bet I'll get back to your emails ASAP.
+Got questions? Ideas? Collaboration opportunities? Or just want to say hi? I'm all ears! Reach out using the methods below. 👇
+I promise to get back to you super fast! 🚀
 
 ---
 
-## **Contact Info**
+## **Get in Touch**
 
 *   **Email:**
     *   [764165941@qq.com](mailto:764165941@qq.com)
 
 *   **Office Hours:**
-    *   Monday to Friday, 9:00 AM - 6:00 PM (GMT+8)
-    *   (Closed on weekends and public holidays)
+    *   Monday - Friday, 9:00 AM - 6:00 PM (GMT+8)
+    *   (Closed on weekends and public holidays. Time to recharge! 🔋)
