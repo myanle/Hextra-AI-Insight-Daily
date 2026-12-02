@@ -4,18 +4,19 @@ type: page
 sidebar:
   exclude: true
 ---
-# Contact Me
+# Hit Me Up 📬
 
-Got questions? Ideas? Collaboration opportunities? Or just want to say hi? I'm all ears! Reach out using the methods below. 👇
-I promise to get back to you super fast! 🚀
+Your feedback, ideas, and collab proposals are totally welcome here, so drop me a line anytime you need a hand or just want to chat. 
+
+Slinging a reply back to your email ASAP is 100% my priority. ⚡
 
 ---
 
-## **Get in Touch**
+## **Ways to Connect** 🌐
 
-*   **Email:**
+*   **Email Address:**
     *   [764165941@qq.com](mailto:764165941@qq.com)
 
 *   **Office Hours:**
-    *   Monday - Friday, 9:00 AM - 6:00 PM (GMT+8)
-    *   (Closed on weekends and public holidays. Time to recharge! 🔋)
+    *   Monday to Friday, 9:00 AM - 6:00 PM (GMT+8) 🕒
+    *   (Closed on weekends and public holidays 🌴)

@@ -5,160 +5,167 @@ sidebar:
   exclude: true
 ---
 # Privacy Policy
+
 *Last updated: July 16, 2025*
 
 ---
 
-This Privacy Policy spells out how we handle your info – collecting, using, and spilling the beans – when you use our service. It also fills you in on your privacy rights and how the law's got your back.
+This Privacy Policy describes our policies and procedures on the collection, use and disclosure of your information when you use the Service and tells you about your privacy rights and how the law protects you.
 
-We totally use your personal data to power up and polish our service. By hopping on board and using our service, you're giving us the green light to collect and use your info just as this Privacy Policy outlines.
+We use your Personal Data to provide and improve the Service. By using the Service, you agree to the collection and use of information in accordance with this Privacy Policy. 🔒
 
-## Let's Get Specific: Explanations & Definitions
-### Quick Explainer
-Words rocking an uppercase initial (the ones kicking off with a capital letter) have the meanings we've set out below. And get this: whether they show up as single or plural, these definitions stay the same.
+## Interpretation and Definitions
+
+### Interpretation
+The words of which the initial letter is capitalized have meanings defined under the following conditions. The following definitions shall have the same meaning regardless of whether they appear in singular or in plural.
 
 ### Definitions
-For the lowdown on this Privacy Policy, here's what we mean:
+For the purposes of this Privacy Policy:
 
-- **Account** means that unique account we whipped up for you to get into our Service or parts of it.
+- **Account** means a unique account created for you to access our Service or parts of our Service.
 
-- **Affiliate** means a company that's either controlling, controlled by, or under common control with another party. "Control" here means owning 50% or more of the shares, equity interest, or other securities that give you voting rights for directors or other big-shot management.
+- **Affiliate** means an entity that controls, is controlled by or is under common control with a party, where "control" means ownership of 50% or more of the shares, equity interest or other securities entitled to vote for election of directors or other managing authority.
 
-- **Company** (referred to as "the Company," "We," "Us," or "Our" in this Agreement) is **Yuan Siwang AI Daily**.
+- **Company** (referred to as either "the Company", "We", "Us" or "Our" in this Agreement) refers to **YuanSiWang AI Daily**. 🏢
 
-- **Cookies** are tiny files websites stash on your computer, mobile, or any other gadget. They're packed with details about your browsing history on that site, plus a bunch of other uses.
+- **Cookies** are small files that are placed on your computer, mobile device or any other device by a website, containing the details of your browsing history on that website among its many uses. 🍪
 
-- **Country** means: California, USA.
+- **Country** refers to: California, United States.
 
-- **Device** means any gadget that can tap into the Service, like a computer, phone, or digital tablet.
+- **Device** means any device that can access the Service such as a computer, a cellphone or a digital tablet. 📱
 
-- **Personal Data** is any info that's linked to an identified or identifiable person.
+- **Personal Data** is any information that relates to an identified or identifiable individual.
 
-- **Service** means this Website, plain and simple.
+- **Service** refers to the Website.
 
-- **Service Provider** means any natural or legal person who crunches data on behalf of the Company. This could be a third-party company or individual we've hired to help out with the Service, provide it for us, perform Service-related tasks, or even help us analyze how the Service is being used.
+- **Service Provider** means any natural or legal person who processes the data on behalf of the Company. It refers to third-party companies or individuals employed by the Company to facilitate the Service, to provide the Service on behalf of the Company, to perform services related to the Service or to assist the Company in analyzing how the Service is used.
 
-- **Usage Data** means data that's automatically scooped up, generated either by using the Service or by the Service's infrastructure itself (think how long you're chilling on a page).
+- **Usage Data** refers to data collected automatically, generated either by the use of the Service or from the Service infrastructure itself (for example, the duration of a page visit).
 
-- **Website** means **Yuan Siwang AI Daily**, which you can find at `https://yuansiwang.netlify.app/`.
+- **Website** refers to **YuanSiWang's AI Daily**, accessible from `https://yuansiwang.netlify.app/`. 🌐
 
-- **You** means the awesome individual hitting up or using the Service, or the company or legal entity they're representing to access or use the Service.
+- **You** means the individual accessing or using the Service, or the company, or other legal entity on behalf of which such individual is accessing or using the Service, as applicable.
 
-## Scooping Up & Using Your Personal Data
-### What Kind of Data Do We Scoop Up?
-#### Your Personal Data, Up Close
-When you're using our Service, we might ask for some personal identifying info that helps us get in touch or figure out who you are. This personal identifying info *could* include, but isn't limited to:
+## Collecting and Using Your Personal Data
+
+### Types of Data Collected
+
+#### Personal Data
+While using Our Service, We may ask you to provide us with certain personally identifiable information that can be used to contact or identify you. Personally identifiable information may include, but is not limited to:
+
 - Email address
 - Usage Data
 
-#### Usage Data: The Nitty-Gritty
-Usage Data gets automatically collected the moment you're jamming with the Service.
+#### Usage Data
+Usage Data is collected automatically when using the Service.
 
-Usage Data might spill details like your Device's Internet Protocol address (aka IP address), your browser type and version, which pages you checked out on our Service, the exact time and date of your visit, how long you hung out on those pages, unique device identifiers, and other techy diagnostic data.
+Usage Data may include information such as Your Device's Internet Protocol address (e.g. IP address), browser type, browser version, the pages of our Service that you visit, the time and date of your visit, the time spent on those pages, unique device identifiers and other diagnostic data.
 
-When you're hitting up the Service with your mobile device, we might automatically grab some info. This could include, but isn't limited to: the type of mobile device you're rocking, its unique ID, your mobile device's IP address, your mobile operating system, the type of mobile internet browser you're using, unique device identifiers, and other diagnostic data.
+When you access the Service by or through a mobile device, We may collect certain information automatically, including, but not limited to, the type of mobile device you use, your mobile device unique ID, the IP address of your mobile device, your mobile operating system, the type of mobile internet browser you use, unique device identifiers and other diagnostic data.
 
-When you're chilling on our Service, or hitting it up via a mobile device, we might also collect the info your browser sends our way.
+We may also collect information that your browser sends whenever you visit our Service or when you access the Service by or through a mobile device.
 
-### Tracking Tech & Cookies: What's the Deal?
-We totally use Cookies and similar tracking tech to keep tabs on activity on our Service and store certain bits of info. The tracking tech we're using includes beacons, tags, and scripts, all designed to gather and track info, plus improve and analyze our Service. The tech we might use includes:
+### Tracking Technologies and Cookies
+We use Cookies and similar tracking technologies to track the activity on Our Service and store certain information. Tracking technologies used are beacons, tags, and scripts to collect and track information and to improve and analyze Our Service. The technologies We use may include:
 
-- **Cookies or Browser Cookies**: A Cookie is a tiny file plonked right onto your Device. You can totally tell your browser to ditch all Cookies or give you a heads-up when one's being sent. But here's the kicker: if you don't play along and accept Cookies, you might miss out on some parts of our Service. Unless you've tweaked your browser settings to give Cookies the cold shoulder, our Service might just use 'em.
-- **Web Beacons**: Some parts of our Service and our emails might have these tiny electronic files called Web Beacons (also known as clear gifs, pixel tags, and single-pixel gifs). These little guys let the Company (for example) count users who've visited those pages or opened an email, and they're used for other related website stats (like figuring out how popular a certain section is and checking the integrity of the system and server).
+- **Cookies or Browser Cookies**: A cookie is a small file placed on your Device. You can instruct your browser to refuse all Cookies or to indicate when a Cookie is being sent. However, if you do not accept Cookies, you may not be able to use some parts of our Service. Unless you have adjusted your browser setting so that it will refuse Cookies, our Service may use Cookies.
+- **Web Beacons**: Certain sections of our Service and our emails may contain small electronic files known as web beacons (also referred to as clear gifs, pixel tags, and single-pixel gifs) that permit the Company, for example, to count users who have visited those pages or opened an email and for other related website statistics (for example, recording the popularity of a certain section and verifying system and server integrity).
 
-Cookies can be either "Persistent" or "Session" Cookies. When you're offline, Persistent Cookies stick around on your personal computer or mobile device, but Session Cookies get wiped clean the moment you close your web browser.
-We roll with both Session and Persistent Cookies for these purposes:
+Cookies can be "Persistent" or "Session" Cookies. Persistent Cookies remain on your personal computer or mobile device when you go offline, while Session Cookies are deleted as soon as you close your web browser.
+
+We use both Session and Persistent Cookies for the purposes set out below:
 
 - **Necessary / Essential Cookies**
   - **Type**: Session Cookies
   - **Administered by**: Us
-  - **Purpose**: These Cookies are absolutely crucial for hooking you up with services available through the Website and letting you rock some of its features. They're super helpful for authenticating users and preventing any dodgy, fraudulent use of user accounts. Without these Cookies, the services you've asked for can't be delivered, and we only use 'em to give you those services.
+  - **Purpose**: These Cookies are essential to provide you with services available through the Website and to enable you to use some of its features. They help to authenticate users and prevent fraudulent use of user accounts. Without these Cookies, the services that you have asked for cannot be provided, and We only use these Cookies to provide you with those services.
 
 - **Cookies Policy / Notice Acceptance Cookies**
   - **Type**: Persistent Cookies
   - **Administered by**: Us
-  - **Purpose**: These Cookies are all about checking if users have given the thumbs-up to the use of cookies on the Website.
+  - **Purpose**: These Cookies identify if users have accepted the use of cookies on the Website.
 
 - **Functionality Cookies**
   - **Type**: Persistent Cookies
   - **Administered by**: Us
-  - **Purpose**: These Cookies let us remember the choices you make when you're rocking the Website, like keeping your login deets or language preferences in mind. The whole point of these Cookies is to give you a more personalized experience and save you from having to punch in your preferences every single time you use the Website.
+  - **Purpose**: These Cookies allow us to remember choices you make when you use the Website, such as remembering your login details or language preference. The purpose of these Cookies is to provide you with a more personal experience and to avoid you having to re-enter your preferences every time you use the Website.
 
-For all the juicy details about the Cookies we use and your options regarding them, just swing by our Cookies Policy or the Cookies section of our Privacy Policy.
+For more information about the cookies we use and your choices regarding cookies, please visit our Cookies Policy or the Cookies section of our Privacy Policy.
 
-### How We Use Your Personal Data: The Lowdown
-The Company might just use Personal Data for these cool purposes:
+### Use of Your Personal Data
+The Company may use Personal Data for the following purposes:
 
-- **To Provide and Maintain our Service**: This includes keeping an eye on how our Service is being used.
-- **To Manage Your Account**: This means handling your registration as a user of the Service. The Personal Data you hand over can totally give you access to different functionalities available to you as a registered user.
-- **For the Performance of a Contract**: This is all about getting down to business to develop, comply with, and deliver the purchase contract for products, items, or services You've snagged, or any other contract you've got with us via the Service.
-- **To Contact You**: This means hitting you up via email, phone calls, SMS, or other similar electronic communication methods (like push notifications from a mobile app). We'll keep you in the loop with updates or informative comms related to functionalities, products, or contracted services, including security updates, whenever they're necessary or make sense.
-- **To Provide You with News**: We'll send you special offers and general info about other goods, services, and events we're offering. These might be similar to stuff you've already bought or asked about, unless you've opted out of getting such info.
-- **To Manage Your Requests**: This involves handling and managing the requests you toss our way.
-- **For Business Transfers**: We might use your info to suss out or go through with a merger, divestiture, restructuring, reorganization, dissolution, or other sale or transfer of some or all of our assets. This could be as a going concern, or as part of bankruptcy, liquidation, or a similar proceeding, where Personal Data held by us about our Service users is among the assets being transferred.
-- **For Other Purposes**: We might use your info for other stuff too, like data analysis, spotting usage trends, figuring out how effective our promo campaigns are, and to evaluate and improve our Service, products, marketing, and your overall experience.
+- **To provide and maintain our Service**, including to monitor the usage of our Service.
+- **To manage Your Account**: to manage your registration as a user of the Service. The Personal Data you provide can give you access to different functionalities of the Service that are available to you as a registered user.
+- **For the performance of a contract**: the development, compliance and undertaking of the purchase contract for the products, items or services you have purchased or of any other contract with Us through the Service.
+- **To contact You**: To contact you by email, telephone calls, SMS, or other equivalent forms of electronic communication, such as a mobile application's push notifications regarding updates or informative communications related to the functionalities, products or contracted services, including the security updates, when necessary or reasonable for their implementation.
+- **To provide You** with news, special offers and general information about other goods, services and events which we offer that are similar to those that you have already purchased or enquired about unless you have opted not to receive such information.
+- **To manage Your requests**: To attend and manage your requests to Us.
+- **For business transfers**: We may use your information to evaluate or conduct a merger, divestiture, restructuring, reorganization, dissolution, or other sale or transfer of some or all of Our assets, whether as a going concern or as part of bankruptcy, liquidation, or similar proceeding, in which Personal Data held by Us about our Service users is among the assets transferred.
+- **For other purposes**: We may use your information for other analysis, such as data analysis, identifying usage trends, determining the effectiveness of our promotional campaigns and to evaluate and improve our Service, products, services, marketing and your experience.
 
-We might share your personal info in these scenarios:
+We may share your personal information in the following situations:
 
-- **With Service Providers**: We might share your Personal Information with Service Providers to keep tabs on and analyze how our Service is being used, and to get in touch with you.
-- **For Business Transfers**: We might share or transfer your Personal Information during any merger, sale of Company assets, financing, or acquisition of all or a portion of our business by another company, or during negotiations for such.
-- **With Affiliates**: We might share your info with our Affiliates. If we do, we'll totally demand that those Affiliates play by the rules of this Privacy Policy. Affiliates include our parent company and any other subsidiaries, joint venture partners, or other companies that we control or that are under common control with us.
-- **With Business Partners**: We might share your info with our Business Partners to hook you up with certain products, services, or promo deals.
-- **With Other Users**: When you're sharing personal info or getting chatty in the public areas with other users, that info might be seen by everyone and could even get publicly broadcast outside.
-- **With Your Consent**: We might spill your Personal Information for any other purpose if you give us the nod.
+- **With Service Providers**: We may share your personal information with Service Providers to monitor and analyze the use of our Service, and to contact you.
+- **For business transfers**: We may share or transfer your personal information in connection with, or during negotiations of, any merger, sale of Company assets, financing, or acquisition of all or a portion of Our business to another company.
+- **With Affiliates**: We may share your information with our affiliates, in which case we will require those affiliates to honor this Privacy Policy. Affiliates include our parent company and any other subsidiaries, joint venture partners or other companies that we control or that are under common control with us.
+- **With business partners**: We may share your information with our business partners to offer you certain products, services or promotions.
+- **With other users**: when you share personal information or otherwise interact in the public areas with other users, such information may be viewed by all users and may be publicly distributed outside.
+- **With Your consent**: We may disclose your personal information for any other purpose with your consent.
 
-### Holding Onto Your Personal Data: The Lowdown
-The Company will only hang onto your Personal Data for as long as it's truly needed for the purposes spelled out in this Privacy Policy. We'll keep and use your Personal Data as long as we have to, for example, to play by the rules of applicable laws, sort out any beefs, and enforce our legal agreements and policies.
+### Retention of Your Personal Data
+The Company will retain your Personal Data only for as long as is necessary for the purposes set out in this Privacy Policy. We will retain and use your Personal Data to the extent necessary to comply with our legal obligations (for example, if we are required to retain your data to comply with applicable laws), resolve disputes, and enforce our legal agreements and policies.
 
-The Company will also keep Usage Data for internal analysis. Usage Data usually sticks around for a shorter period, unless that data is being used to amp up the security of our Service or boost its functionality, or if we're legally obliged to hold onto that data for longer.
+The Company will also retain Usage Data for internal analysis purposes. Usage Data is generally retained for a shorter period of time, except when this data is used to strengthen the security or to improve the functionality of Our Service, or We are legally obligated to retain this data for longer time periods.
 
-### Shifting Your Personal Data Around
-Your information (that includes Personal Data) gets processed at the Company's operational offices and any other spots where the parties involved in the processing are located. What this means is, this info might get shipped over to, and stored on, computers located outside of your state, province, country, or other governmental jurisdiction. Now, the data protection laws in those places might be a bit different from what you're used to in your jurisdiction.
+### Transfer of Your Personal Data
+Your information, including Personal Data, is processed at the Company's operating offices and in any other places where the parties involved in the processing are located. It means that this information may be transferred to — and maintained on — computers located outside of your state, province, country or other governmental jurisdiction where the data protection laws may differ than those from your jurisdiction.
 
-By agreeing to this Privacy Policy and handing over such info, you're totally giving your consent to that transfer.
+Your consent to this Privacy Policy followed by your submission of such information represents your agreement to that transfer.
 
-The Company will take all reasonably necessary steps to make sure your data is handled securely and in line with this Privacy Policy. We won't be shipping your Personal Data to any organization or country unless there are solid controls in place (including security for your data and other personal info).
+The Company will take all steps reasonably necessary to ensure that your data is treated securely and in accordance with this Privacy Policy and no transfer of your Personal Data will take place to an organization or a country unless there are adequate controls in place including the security of your data and other personal information.
 
-### Want to Delete Your Personal Data? Here's How!
-You totally have the right to delete or ask us to help you ditch the Personal Data we've collected about you.
+### Delete Your Personal Data
+You have the right to delete or request that We assist in deleting the Personal Data that We have collected about you.
 
-Our Service might let you zap certain info about yourself right from inside the Service.
+Our Service may give you the ability to delete certain information about you from within the Service.
 
-You can always log into your Account (if you've got one) and hit up the account settings section that lets you manage your personal info to update, modify, or delete your deets. Or, you can just get in touch with us to ask for access, correction, or deletion of any Personal Information you've given us.
+You may update, amend, or delete your information at any time by signing in to your Account, if you have one, and visiting the account settings section that allows you to manage your personal information. You may also contact Us to request access to, correct, or delete any personal information that you have provided to Us.
 
-But hold up: sometimes we might need to keep certain info if we've got a legal obligation or a legit reason to.
+Please note, however, that We may need to retain certain information when we have a legal obligation or lawful basis to do so.
 
-### When We Might Spill Your Personal Data
-#### Business Deals & Shuffles
-If the Company gets caught up in a merger, acquisition, or asset sale, your Personal Data might get transferred. We'll totally give you a heads-up before your Personal Data gets moved and falls under a different Privacy Policy.
+### Disclosure of Your Personal Data
 
-#### Law Enforcement Asking Nicely (or Not)
-Under certain circumstances, the Company might have to spill your Personal Data if the law demands it or if there's a valid request from public authorities (like a court or a government agency).
+#### Business Transactions
+If the Company is involved in a merger, acquisition or asset sale, your Personal Data may be transferred. We will provide notice before your Personal Data is transferred and becomes subject to a different Privacy Policy.
 
-#### Other Legal Stuff We Gotta Do
-The Company might just reveal your Personal Data because we genuinely believe such action is necessary to:
-- Play by the legal rules
+#### Law enforcement
+Under certain circumstances, the Company may be required to disclose your Personal Data if required to do so by law or in response to valid requests by public authorities (e.g. a court or a government agency).
+
+#### Other legal requirements
+The Company may disclose your Personal Data in the good faith belief that such action is necessary to:
+- Comply with a legal obligation
 - Protect and defend the rights or property of the Company
-- Prevent or investigate possible wrongdoing connected with the Service
-- Keep Service users or the public safe and sound
-- Steer clear of legal liability
+- Prevent or investigate possible wrongdoing in connection with the Service
+- Protect the personal safety of Users of the Service or the public
+- Protect against legal liability
 
-### Keeping Your Personal Data Safe: Our Vow (and the Reality Check)
-The security of Your Personal Data is super important to us! But hey, let's keep it real: no method of transmission over the Internet or electronic storage is 100% foolproof. While we bust our chops to use commercially acceptable ways to protect your Personal Data, we just can't guarantee its absolute security.
+### Security of Your Personal Data
+The security of your Personal Data is important to Us, but remember that no method of transmission over the Internet, or method of electronic storage is 100% secure. While We strive to use commercially acceptable means to protect your Personal Data, We cannot guarantee its absolute security. 🛡️
 
-## Heads Up on Kids' Privacy
-Our Service isn't aimed at anyone under the age of 13. We don't knowingly collect personally identifiable info from anyone under 13. If you're a parent or guardian and you're clued in that your kiddo has given us Personal Data, please hit us up. If we discover we've scooped up Personal Data from anyone under 13 without verifiable parental consent, we'll totally scramble to zap that info from our servers.
+## Children's Privacy
+Our Service does not address anyone under the age of 13. We do not knowingly collect personally identifiable information from anyone under the age of 13. If you are a parent or guardian and you are aware that your child has provided Us with Personal Data, please contact Us. If We become aware that We have collected Personal Data from anyone under the age of 13 without verification of parental consent, We take steps to remove that information from Our servers.
 
-If we need to lean on consent as the legal lowdown for processing your info, and your country calls for parental consent, we might just ask for your parent's okay before we scoop up and use that info.
+If We need to rely on consent as a legal basis for processing your information and your country requires consent from a parent, We may require your parent's consent before We collect and use that information.
 
-## Jumping to Other Websites? Read This!
-Our Service might have links that shoot you over to other websites we don't operate. If you click on a third-party link, you'll be whisked away to that third party's site. We seriously recommend you peek at the Privacy Policy of every single website you visit.
+## Links to Other Websites
+Our Service may contain links to other websites that are not operated by Us. If you click on a third party link, you will be directed to that third party's site. We strongly advise you to review the Privacy Policy of every site you visit.
 
-We've got zero control over the content, privacy policies, or practices of any third-party sites or services, and we're not taking any responsibility for them. 🙅‍♀️
+We have no control over and assume no responsibility for the content, privacy policies or practices of any third party sites or services.
 
-## Updates to This Privacy Policy: The Heads-Up
-We might update our Privacy Policy every now and then. We'll let you know about any changes by dropping the new Privacy Policy right here on this page.
+## Changes to this Privacy Policy
+We may update Our Privacy Policy from time to time. We will notify you of any changes by posting the new Privacy Policy on this page.
 
-Before the changes officially kick in, we'll give you a heads-up via email and/or a prominent notice on our Service. We'll also update that "Last updated date" right at the top of this Privacy Policy.
+We will let you know via email and/or a prominent notice on Our Service, prior to the change becoming effective and update the "Last updated" date at the top of this Privacy Policy.
 
-You're totally advised to swing by this Privacy Policy periodically to catch any changes. These changes to this Privacy Policy are live the moment they're posted on this page.
+You are advised to review this Privacy Policy periodically for any changes. Changes to this Privacy Policy are effective when they are posted on this page.
