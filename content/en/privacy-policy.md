@@ -22,13 +22,13 @@ Words of which the initial letter is capitalized have meanings defined under the
 ### Definitions
 For the purposes of this Privacy Policy:
 
-- **Account** means a unique account created for You to access our Service or parts of our Service.
+- **Account** means a unique account created for you to access our Service or parts of our Service.
 
 - **Affiliate** means an entity that controls, is controlled by or is under common control with a party, where "control" means ownership of 50% or more of the shares, equity interest or other securities entitled to vote for election of directors or other managing authority.
 
 - **Company** (referred to as either "the Company", "We", "Us" or "Our" in this Agreement) refers to **Yuansiwang AI Daily**.
 
-- **Cookies** are small files that are placed on Your computer, mobile device or any other device by a website, containing the details of Your browsing history on that website among its many uses.
+- **Cookies** are small files that are placed on your computer, mobile device or any other device by a website, containing the details of your browsing history on that website among its many uses.
 
 - **Country** refers to: California, United States.
 
@@ -51,7 +51,7 @@ For the purposes of this Privacy Policy:
 ### Types of Data Collected
 
 #### Personal Data
-While using Our Service, We may ask You to provide Us with certain personally identifiable information that can be used to contact or identify You. Personally identifiable information may include, but is not limited to:
+While using Our Service, We may ask you to provide us with certain personally identifiable information that can be used to contact or identify you. Personally identifiable information may include, but is not limited to:
 
 - Email address
 - Usage Data
@@ -68,7 +68,7 @@ We may also collect information that Your browser sends whenever You visit our S
 ### Tracking Technologies and Cookies
 We use Cookies and similar tracking technologies to track the activity on Our Service and store certain information. Tracking technologies used are beacons, tags, and scripts to collect and track information and to improve and analyze Our Service. The technologies We use may include:
 
-- **Cookies or Browser Cookies**: A cookie is a small file placed on Your Device. You can instruct Your browser to refuse all Cookies or to indicate when a Cookie is being sent. However, if You do not accept Cookies, You may not be able to use some parts of our Service. Unless you have adjusted Your browser setting so that it will refuse Cookies, our Service may use Cookies.
+- **Cookies or Browser Cookies**: A cookie is a small file placed on Your Device. You can instruct Your browser to refuse all Cookies or to indicate when a Cookie is being sent. However, If You do not accept Cookies, You may not be able to use some parts of our Service. Unless you have adjusted Your browser setting so that it will refuse our Cookies, our Service may use Cookies.
 - **Web Beacons**: Certain sections of our Service and our emails may contain small electronic files known as web beacons (also referred to as clear gifs, pixel tags, and single-pixel gifs) that permit the Company, for example, to count users who have visited those pages or opened an email and for other related website statistics (for example, recording the popularity of a certain section and verifying system and server integrity).
 
 Cookies can be "Persistent" or "Session" Cookies. Persistent Cookies remain on Your personal computer or mobile device when You go offline, while Session Cookies are deleted as soon as You close Your web browser.
@@ -106,7 +106,7 @@ The Company may use Personal Data for the following purposes:
 
 We may share Your personal information in the following situations:
 
-- **With Service Providers**: We may share Your personal information with Service Providers to monitor and analyze the use of our Service, and to contact You.
+- **With Service Providers**: We may share Your personal information with Service Providers to monitor and analyze the use of our Service, to contact You.
 - **For business transfers**: We may share or transfer Your personal information in connection with, or during negotiations of, any merger, sale of Company assets, financing, or acquisition of all or a portion of Our business to another company.
 - **With Affiliates**: We may share Your information with Our affiliates, in which case we will require those affiliates to honor this Privacy Policy. Affiliates include Our parent company and any other subsidiaries, joint venture partners or other companies that We control or that are under common control with Us.
 - **With business partners**: We may share Your information with Our business partners to offer You certain products, services or promotions.
@@ -139,10 +139,10 @@ Please note, however, that We may need to retain certain information when we hav
 #### Business Transactions
 If the Company is involved in a merger, acquisition or asset sale, Your Personal Data may be transferred. We will provide notice before Your Personal Data is transferred and becomes subject to a different Privacy Policy.
 
-#### Law Enforcement
-Under certain circumstances, the Company may be required to disclose Your Personal Data if required to do so by law or in response to valid requests by public authorities (e.g. a court or a government agency).
+#### Law enforcement
+Under certain circumstances, the Company may be required to disclose Your Personal Data if required to do law or in response to valid requests by public authorities (e.g. a court or a government agency).
 
-#### Other Legal Requirements
+#### Other legal requirements
 The Company may disclose Your Personal Data in the good faith belief that such action is necessary to:
 - Comply with a legal obligation
 - Protect and defend the rights or property of the Company
