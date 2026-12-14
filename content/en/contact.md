@@ -4,19 +4,19 @@ type: page
 sidebar:
   exclude: true
 ---
-# Hit Me Up 📬
+# Get in Touch 📬
 
-Your thoughts, questions, and collab ideas are always welcome here—seriously, drop a line whenever! Reach out through the channels below if you need any support or just want to chat. 💬
+Your feedback, questions, and ideas are always welcome here. Drop a line for any inquiries, collab opportunities, or support needs right through the channels below. 💡
 
-Quick replies guaranteed for all your emails! ⚡
+Getting back to your emails in a flash is a promise. ⚡
 
 ---
 
-## **Get in Touch** 🤝
+## **Contact Info** 📞
 
-*   **Email Address:** 📧
+*   **Email Address (Email):** 📧
     *   [764165941@qq.com](mailto:764165941@qq.com)
 
-*   **Office Hours:** ⏰
-    *   Monday to Friday, 9:00 AM - 6:00 PM (GMT+8)
-    *   (Weekend vibes & public holidays off) 🌴
+*   **Business Hours (Office Hours):** 🕒
+    *   Monday through Friday, 9:00 AM - 6:00 PM (GMT+8)
+    *   (Weekend downtime and public holidays off) 🏖️
