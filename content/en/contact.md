@@ -6,17 +6,17 @@ sidebar:
 ---
 # Hit Me Up 📬
 
-Your thoughts, questions, and collaboration ideas are always welcome here! Drop a line if you need a hand or just want to chat. 🤝
+Your feedback, questions, and collaboration ideas are totally welcome here—hit me up anytime you need a hand. 🤝
 
-A speedy reply to your email is totally guaranteed. ⚡
+Your emails will definitely get a prompt reply from my end. ⚡
 
 ---
 
-## **Get in Touch** 📲
+## **Ways to Connect** 📡
 
-*   **Email Address:**
+*   **Email Address (Email):** 📧
     *   [764165941@qq.com](mailto:764165941@qq.com)
 
-*   **Office Hours:**
-    *   Monday through Friday, 9:00 AM - 6:00 PM (GMT+8)
-    *   (Weekend vibes and public holidays off) 🌴
+*   **Working Hours (Office Hours):** ⏰
+    *   Monday to Friday, 9:00 AM - 6:00 PM (GMT+8) 🕒
+    *   (Closed on weekends and public holidays) 🌴

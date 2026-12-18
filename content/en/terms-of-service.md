@@ -10,40 +10,40 @@ sidebar:
 
 ---
 
-Welcome to this website (hereinafter referred to as the "[This Website](http://example.com)" or "[We](http://example.com)"). Please read the following terms of service carefully before using our services. Your access or use of [This Website](http://example.com) signifies your agreement and acceptance of these terms. 🤝
+Welcome to this website (hereinafter referred to as the "**Site**" or "**We**"). Please read the following terms of service carefully before using our services. Your access to or use of the Site indicates your agreement and acceptance of these terms. 🚀
 
-## 1. Service Introduction 🚀
-[Paid subscription content and membership services](http://example.com), including but not limited to blog posts, exclusive resources, e-books, and community interaction, are provided to users by [This Website](http://example.com). Access to some content is restricted to subscribed users only. 🔒
+## 1. Introduction to Services 💡
+Paid subscription content and membership services are provided to users by the Site, including but not limited to blog posts, exclusive resources, e-books, community interaction, and more. Access to partial content is restricted to subscribed users only. 🔓
 
 ## 2. User Registration and Accounts 👤
-- [Valid email addresses and passwords](http://example.com) must be provided by users to register an account. ✉️
-- [Account security and all activities](http://example.com) are the user's responsibility, and [transferring or sharing accounts](http://example.com) is strictly prohibited. 🚫
-- [This Website](http://example.com) reserves the right to [suspend or terminate accounts](http://example.com) if users violate these terms. ⚠️
+- Valid email addresses and passwords must be provided by users to register an account.
+- Security of their accounts and all activities performed under them must be managed by users, and transferring or sharing accounts is **strictly prohibited**. 🛑
+- The right to **suspend or terminate** user accounts in the event of a violation of these terms is reserved by the Site.
 
 ## 3. Paid Subscription Services 💳
-- [Subscription services](http://example.com) operate on a monthly/annual billing basis, with fees clearly stated on the checkout page. 💵
-- [All payments](http://example.com) are processed through third-party payment platforms (such as Stripe and PayPal), and your payment information is never stored by [This Website](http://example.com). 🛡️
-- [Subscriptions](http://example.com) will [automatically renew](http://example.com) unless canceled by you before the current billing cycle ends. 🔄
-- [Payments](http://example.com) are [non-refundable](http://example.com) unless mandated by law or otherwise stated in specific promotions. 💸
+- Monthly or annual billing is utilized for subscription services, with fees clearly stated on the checkout page.
+- Third-party payment platforms (such as Stripe and PayPal) are used to complete all payments, and your payment information is never stored by the Site. 🔒
+- Automatic renewal of subscriptions will occur unless cancellation is made by you before the current billing cycle ends. 🔄
+- Non-refundable payments are enforced unless required by law or stated otherwise in specific promotions. 💸
 
-## 4. Content Usage and Intellectual Property 🧠
-- [Copyrights of all original content](http://example.com) belong exclusively to [This Website](http://example.com), and unauthorized copying, reposting, or commercial use is forbidden. 📋
-- [Users](http://example.com) are granted only a [non-exclusive, non-transferable right of access](http://example.com) for personal study and reading. 📖
-- [Authorization from this website](http://example.com) must be obtained for commercial use or extensive quoting. ✍️
+## 4. Content Usage and Intellectual Property 📚
+- Copyright for all original content belongs to the Site, and unauthorized copying, republishing, or commercial use is prohibited. ⚠️
+- Non-exclusive, non-transferable access rights for personal learning and reading are granted to users.
+- Authorization from the Site must be requested for commercial use or extensive citations. ✍️
 
 ## 5. User Code of Conduct 🛡️
-- [Uploading, posting, or spreading any illegal, harassing, false, offensive, or rights-infringing content](http://example.com) is strictly prohibited. 🚫
-- [Batch downloading, scraping, or cracking of member content through technical means](http://example.com) is strictly prohibited. 🤖
-- [This Website](http://example.com) reserves the right to remove inappropriate content and [ban rule-breaking users](http://example.com). 🔨
+- Uploading, publishing, or spreading illegal, harassing, false, offensive, or rights-infringing content is **strictly prohibited**. 🚫
+- Batch downloading, scraping, or cracking of member content through technical means is **strictly prohibited**. 💻
+- Removal of inappropriate content and **banning of violating users** are rights reserved by the Site.
 
-## 6. Service Changes and Interruptions 🔌
-- [The right to modify, suspend, or terminate part or all services at any time without prior notice](http://example.com) is reserved by us. ⏳
-- [This Website](http://example.com) assumes [no liability for compensation](http://example.com) if content becomes temporarily inaccessible due to force majeure, server failures, or third-party service outages. 🌩️
+## 6. Service Changes and Interruptions ⚡
+- The right to modify, suspend, or terminate part or all services at any time without prior notice is reserved by us.
+- Liability for compensation is **not assumed** by the Site if temporary content inaccessibility is caused by force majeure, server failures, or third-party service interruptions.
 
 ## 7. Disclaimer ⚠️
-- [Information provided on this website](http://example.com) is for reference only and [does not constitute](http://example.com) any professional advice (such as financial, legal, or medical advice). 💡
-- [This Website](http://example.com) holds [no responsibility whatsoever](http://example.com) for any direct or indirect losses incurred by users through the use of our content or services. 🤷‍♂️
+- Informational purposes only are served by the content provided on the Site, which **does not constitute** any professional advice (such as financial, legal, or medical advice).
+- Direct or indirect losses incurred by users from utilizing the content or services of the Site are **not the responsibility** of the Site.
 
 ## 8. Governing Law ⚖️
-- [California law in the United States](http://example.com) governs these terms of service and shall be interpreted accordingly, without regard to conflict of law principles. 🇺🇸
-- [Any disputes arising from or related to these terms](http://example.com) shall first be resolved amicably through negotiations; if negotiations fail, you agree to submit to the jurisdiction of the courts located in Santa Clara County, California. 🏛️
+- California law of the United States governs these terms of service and is used for their interpretation, without regard to conflict of law principles. 🇺🇸
+- Friendly negotiations must first be attempted by both parties to resolve any disputes arising from or related to these terms; if negotiations fail, submission to the jurisdiction of the courts in Santa Clara County, California is agreed to by you. 🤝
