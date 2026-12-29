@@ -6,9 +6,9 @@ sidebar:
 ---
 # Hit Me Up 📬
 
-Your feedback, questions, and collaboration ideas are totally welcome here—hit me up anytime you need a hand. 🤝
+Your thoughts, questions, and collaboration ideas are always welcome here, so feel free to reach out anytime you need a hand! 🤝
 
-Your emails will definitely get a prompt reply from me. ⚡
+Getting back to your emails ASAP is my absolute promise. ⚡
 
 ---
 
@@ -19,4 +19,4 @@ Your emails will definitely get a prompt reply from me. ⚡
 
 *   **Office Hours:**
     *   Monday to Friday, 9:00 AM - 6:00 PM (GMT+8) ⏰
-    *   (Taking a break on weekends and public holidays) 🌴
+    *   (Closed on weekends and public holidays 🌴)
