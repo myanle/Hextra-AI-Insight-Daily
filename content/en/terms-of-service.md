@@ -4,46 +4,46 @@ type: page
 sidebar:
   exclude: true
 ---
-# Terms of Service
+# Terms of Service 📜
 
 *Effective Date: July 16, 2025* 📅
 
 ---
 
-Welcome to our website (hereinafter referred to as "this site" or "we"). Please read the following terms of service carefully before using our services. Your access or use of this site indicates your agreement and acceptance of these terms. 🤝
+Welcome to this website (hereinafter referred to as the "**Site**" or "**We**"). Please read the following terms of service carefully before using the services of the Site. Your access or use of the Site indicates your agreement and acceptance of these terms. 👍
 
 ## 1. Service Introduction 🚀
-Paid subscription content and membership services are provided to users by this site, including but not limited to blog posts, exclusive resources, e-books, and community interactions. Some content is restricted to subscribed users only. 📚
+Paid subscription content and membership services are provided to users by the Site, including but not limited to blog posts, exclusive resources, e-books, community interaction, and more. Access to partial content is restricted exclusively to subscribed users. 💡
 
-## 2. User Registration and Accounts 👤
-- Valid email addresses and password settings are required for users to register accounts.
-- Account security and all activities must be managed by users themselves, with account transfer or sharing strictly **prohibited**. 🚫
-- The right to **suspend or terminate** accounts under conditions of rule violations is reserved by this site.
+## 2. User Registration and Account 👤
+- Valid email addresses and passwords must be provided by users to register accounts. 📧
+- Account security and all activities must be managed by users themselves, and transferring or sharing accounts is **strictly prohibited** 🚫.
+- Account suspension or termination under conditions of terms violation can be executed by the Site ⚡.
 
 ## 3. Paid Subscription Services 💳
-- Monthly or annual billing is utilized for subscription services, with fees clearly displayed on the checkout page.
-- Third-party payment platforms (such as Stripe and PayPal) are used to process all payments, and payment information is never stored by this site.
-- **Automatic renewal** applies to subscriptions unless cancellation occurs before the current billing cycle ends. 🔄
-- **No refunds** are granted after payment, except where required by law or stated otherwise in specific promotions. 💸
+- Monthly or annual billing is applied to subscription services, with fees clearly displayed on the checkout page. 💰
+- Third-party payment platforms (such as Stripe, PayPal) are utilized for all payments, and your payment details are not stored by the Site. 🔒
+- Automatic renewal of subscriptions will occur unless cancellation is completed by you before the current billing cycle ends. 🔄
+- Non-refundable terms apply to all payments after completion, unless mandated by law or otherwise specified in specific promotions. 💸
 
 ## 4. Content Usage and Intellectual Property 🧠
-- **Copyright for all original content** belongs to this site, and unauthorized copying, reposting, or commercial use is not allowed. 
-- **Non-exclusive, non-transferable access rights** are granted to users for personal study and reading only. 📖
-- Authorization must be requested from this site if commercial use or extensive quoting is needed.
+- Copyrights of all original content belong exclusively to the Site, and unauthorized copying, reposting, or commercial use is forbidden. 📚
+- Non-exclusive, non-transferable access rights are granted to users solely for personal learning and reading purposes. 👀
+- Authorization from the Site must be obtained for commercial use or extensive quoting. ✍️
 
 ## 5. User Code of Conduct 🛡️
-- Uploading, posting, or spreading illegal, harassing, false, offensive, or rights-infringing content is **strictly prohibited**. 🛑
-- Bulk downloading, scraping, or cracking of member content through technical means is **forbidden**.
-- The removal of inappropriate content and **banning of rule-breaking users** are rights reserved by this site.
+- Uploading, publishing, or spreading illegal, harassing, false, offensive, or rights-violating content is strictly banned by users 🛑.
+- Batch downloading, scraping, or cracking of member content through technical means is forbidden 🤖.
+- Inappropriate content removal and rule-breaking user bans can be enforced by the Site 🔨.
 
 ## 6. Service Changes and Interruptions ⚠️
-- The right to change, suspend, or terminate part or all services at any time without prior notice is retained by us.
-- Liability for compensation is **not assumed** by this site if temporary inaccessibility of content results from force majeure, server failures, or third-party service interruptions.
+- Rights to modify, suspend, or terminate parts or all services at any time without prior notice are reserved by us. ⏱️
+- Temporary service unavailability caused by force majeure, server failures, or third-party service outages does not hold the Site liable for compensation. 📉
 
-## 7. Disclaimer ⚖️
-- Information provided on this site is for reference only and does not constitute any professional advice (such as financial, legal, or medical advice). 💡
-- Direct or indirect losses incurred by users due to the use of content or services on this site are **not our responsibility**.
+## 7. Disclaimer 🔍
+- Information provided by the Site is for reference purposes only and does not constitute any professional advice (such as financial, legal, or medical advice). 💡
+- Direct or indirect losses incurred by users from utilizing the Site's content or services are not the responsibility of the Site. 🛡️
 
-## 8. Governing Law 📜
-- Laws of the State of California, USA, apply to these terms of service and govern their interpretation, without regard to conflict of law principles.
-- Friendly negotiations should first be attempted by both parties to resolve any disputes arising from or related to these terms; if negotiations fail, you agree to submit to the jurisdiction of the courts located in Santa Clara County, California. 🏛️
+## 8. Governing Law ⚖️
+- California state law in the United States governs these Terms of Service and is used for their interpretation, without regard to conflict of law principles. 📜
+- Friendly negotiations must first be attempted by both parties to resolve any disputes arising from or related to these terms; unresolved disputes must be submitted to courts with jurisdiction in Santa Clara County, California, as agreed by you. 🏛️

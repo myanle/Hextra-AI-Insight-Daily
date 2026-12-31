@@ -4,19 +4,19 @@ type: page
 sidebar:
   exclude: true
 ---
-# Contact Me 📬
+# Get in Touch 📬
 
-Hearing your thoughts, ideas, and feedback genuinely makes my day! Drop me a line anytime via the channels below if you’ve got questions, want to team up, or need a hand. 🤝
+Hearing your thoughts and feedback genuinely excites me. Drop me a line through the channels below whenever you’ve got questions, want to team up, or need a hand. 🤝
 
 Getting back to your emails ASAP is my absolute promise. ⚡
 
 ---
 
-## **Get in Touch** 📲
+## **Contact Info** 📞
 
-*   **[Email Address](mailto:764165941@qq.com):**
+*   **Email:**
     *   [764165941@qq.com](mailto:764165941@qq.com)
 
-*   **[Office Hours](mailto:764165941@qq.com):**
-    *   Monday through Friday, 9:00 AM - 6:00 PM (GMT+8) 🕒
-    *   (Offline on weekends and public holidays) 🌴
+*   **Office Hours:**
+    *   Monday through Friday, 9:00 AM - 6:00 PM (GMT+8) ⏰
+    *   (Closed on weekends and public holidays) 🌴
