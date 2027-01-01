@@ -6,17 +6,17 @@ sidebar:
 ---
 # Get in Touch 📬
 
-Hearing your thoughts and feedback genuinely excites me. Drop me a line through the channels below whenever you’ve got questions, want to team up, or need a hand. 🤝
+You know I'm all ears for your thoughts and feedback! Hit me up through the channels below if you've got questions, collaboration ideas, or need some backup. 🚀
 
-Getting back to your emails ASAP is my absolute promise. ⚡
+Your emails will get a lightning-fast reply from me, I promise! ⚡
 
 ---
 
 ## **Contact Info** 📞
 
-*   **Email:**
+*   **[Email Address](mailto:764165941@qq.com):**
     *   [764165941@qq.com](mailto:764165941@qq.com)
 
-*   **Office Hours:**
+*   **[Working Hours](mailto:764165941@qq.com):**
     *   Monday through Friday, 9:00 AM - 6:00 PM (GMT+8) ⏰
-    *   (Closed on weekends and public holidays) 🌴
+    *   ([Closed on weekends and public holidays](mailto:764165941@qq.com))
