@@ -5,71 +5,72 @@ breadcrumbs: false
 next: /en/2025-08/2025-08-15
 description: Daily selection of AI industry news, open source hot spots, academic
   frontiers and big V opinions. AI information; AI daily; AI knowledge base; AI tutorials;
-  AI information daily; AI tools;Claude Code just dropped a brand-new "Learning Mode"
-  designed to fix that nasty "AI brain rot" caused by leaning too hard on AI. Instead
-  of just handing you the answers, this mode acts like a coding personal trainer,
-  forcing you to pause at key checkpoints and write the code yourself so you actua...
+  AI information daily; AI tools;Claude Code rolled out a brand-new "Learning Mode"
+  designed to tackle the "AI brain atrophy" struggle tied to long-term AI crutches.
+  This mode ditches direct answers to act like a coding personal trainer, prompting
+  users to pause at critical steps and crush tasks manually so they actually level
+  u...
 cascade:
   type: docs
 ---
-## ApeThought Insights Daily 2025/8/17
+## APISpace Insights Daily 2025/8/17
 
-> `ApeThought Daily` 
+> `APISpace Daily` 
 
 
 
 ### **AI Content Summary**
 
 ```
-Claude Code rolled out a "Learning Mode" to help users dodge skill degradation triggered by over-reliance on AI; Google open-sourced the lightweight giant Gemma 3 270M, packing killer performance and dead-simple deployment. OpenAI's wild blueprint drops jaw-dropping investments and brain-computer interfaces, while Altman insists AI is entering a make-or-break era.
-The Synced 10th Anniversary & ASI Era Kickoff is live alongside fresh AI talent recruitment; loads of open-source projects and AI tech breakthroughs are rolling out, like the Hi3DEval evaluation framework and the Auto-RCA framework.
-Fei-Fei Li and Hinton are clashing over AI safety risks, with the former preaching governance and the latter sweating over superintelligence running wild; a fresh AI benchmark dubbed FormulaOne just totally bamboozled top-tier large models.
+Claude Code has rolled out a "Learning Mode" to help users dodge skill degradation caused by leaning too hard on AI; Google just open-sourced Gemma 3 270M, a nimble lightweight model packing serious performance and easy deployment. OpenAI's grand vision maps out massive investments and brain-computer interfaces, with Altman calling this a crunch time for AI evolution.
+The Synced 10th Anniversary Gala kicked off the ASI era alongside open hiring for AI roles; multiple open-source projects and AI tech breakthroughs are making waves, such as the Hi3DEval benchmark and the Auto-RCA framework.
+Fei-Fei Li and Geoffrey Hinton are locking horns with differing views on AI safety—Li leans into governance, while Hinton frets over superintelligence running wild; a fresh AI evaluation benchmark dubbed FormulaOne just totally fried top-tier large models.
 ```
 
 
 
 ### **Today's AI News**
 
-1. **Claude Code** just dropped a brand-new **"Learning Mode"** designed to fix that nasty **"AI brain rot"** caused by leaning too hard on AI. Instead of just handing you the answers, this mode acts like a coding personal trainer, forcing you to pause at key checkpoints and write the code yourself so you actually level up your dev chops.
+1. **Claude Code** rolled out a brand-new **"Learning Mode"** designed to tackle the **"AI brain atrophy"** struggle tied to long-term AI crutches. This mode ditches direct answers to act like a coding personal trainer, prompting users to pause at critical steps and crush tasks manually so they actually level up their coding chops.
 
-2. **Gemma 3 270M** is a slick open-source lightweight heavy-hitter from Google sitting at just 270M parameters, yet it absolutely crushes **instruction following** and **text structuring** tasks, smoking even some beefier models. Its ultra-low power footprint lets it run right on your phone or Raspberry Pi, making it a total no-brainer for spinning up snappy, budget-friendly AI apps.
+2. **Gemma 3 270M** dropped as an open-source lightweight heavy-hitter from Google, packing a tight 270M parameters while totally crushing **instruction following** and **text structuring** tasks, even punching above its weight against bulkier models. Its low-power footprint lets it run smoothly right on smartphones or Raspberry Pis, making it prime real estate for spinning up nimble, snappy, and budget-friendly AI apps.
 
-3. **OpenAI** CEO Sam Altman laid out his crazy grand vision for the company: dropping trillions into data centers, cooking up custom AI hardware, and even diving into **brain-computer interfaces** while gunning to disrupt search and social media. He argues we are riding an AI hype wave that feels dead-ringer for the dot-com bubble, declaring the drop of GPT-5 as the ultimate "best of times, worst of times" moment.
+3. **OpenAI** CEO Sam Altman mapped out a wild vision for the company: dropping trillions into data centers and custom AI hardware, diving deep into **brain-computer interfaces**, and gunning to flip search and social media upside down. He flagged that we are riding an AI boom totally reminiscent of the dot-com bubble, cementing the drop of GPT-5 as the ultimate era of "it was the best of times, it was the worst of times."
 
-4. **The Synced 10th Anniversary & ASI Era Kickoff** is officially underway! Synced is hunting for rockstar talent across multiple roles including AI industry reporting lead, senior video editor, senior editor/editor, and editorial interns, so jump in if you live and breathe AI! [🔗 Synced Careers](This placeholder is for the official Synced recruitment link, which wasn't provided in the original text)
+4. **The Synced 10th Anniversary Gala** officially ignited the ASI era! Synced is currently hunting for talent across multiple gigs including AI industry lead reporters, senior video editors, senior editors, editors, and editorial interns, so jump in if you live and breathe AI! [🔗 Synced Recruitment Info](Here should be the official Synced recruitment link, not provided in the original text)
 
-5. **Hi3DEval** is a fresh, bulletproof 3D generation quality scoring framework rolled out by the Shanghai Artificial Intelligence Laboratory alongside a crew of universities, rocking an object-level, part-level, and material-theme three-tier evaluation protocol to ruthlessly audit 3D models across overall shape, local structure, and material realism. [🔗 Hi3DEval Project Home](https://zyh482.github.io/Hi3DEval/) [🔗 3D Generation Leaderboard](https://huggingface.co/spaces/3DTopia/3DGen-Leaderboard)
+5. **Hi3DEval** rolled out from Shanghai AI Laboratory alongside multiple universities as a sharper, all-encompassing 3D generation quality assessment framework, leveraging a three-tier evaluation protocol covering object, part, and material themes to grade 3D models across overall shape, local structure, and material realism. [🔗 Hi3DEval Project Homepage](https://zyh482.github.io/Hi3DEval/) [🔗 3D Generation Leaderboard](https://huggingface.co/spaces/3DTopia/3DGen-Leaderboard)
 
-6. **build-your-own-x** GitHub repo hooks you up with a DIY roadmap to build all sorts of tech stacks from scratch, helping you grind out solid coding skills through pure hands-on practice. [🔗 Project Repository](https://github.com/codecrafters-io/build-your-own-x)
+6. **build-your-own-x** GitHub repository serves up a hands-on learning roadmap for building all kinds of tech completely from scratch, arming users to lock down programming skills through pure practice. [🔗 Project Repository](https://github.com/codecrafters-io/build-your-own-x)
 
-7. **90DaysOfCyberSecurity** hooks you up with a 90-day cyber security boot camp covering everything from rookie certs to ninja-level tactics. [🔗 Project Repository](https://github.com/farhanashrafdev/90DaysOfCyberSecurity)
+7. **90DaysOfCyberSecurity** delivers a solid 90-day cybersecurity bootcamp spanning every corner of the infosec landscape from entry-level certs to advanced wizardry. [🔗 Project Repository](https://github.com/farhanashrafdev/90DaysOfCyberSecurity)
 
-8. **awesome-mac** rounds up a killer stash of must-have Mac apps, making it an absolute goldmine for Apple nerds. [🔗 Project Repository](https://github.com/jaywcjlove/awesome-mac)
+8. **awesome-mac** rounds up a killer stash of elite software for macOS, standing as an absolute treasure trove for Mac power users. [🔗 Project Repository](https://github.com/jaywcjlove/awesome-mac)
 
-9. **parlant** is a slick LLM agent designed to slice through the friction of building LLM-powered apps with drop-dead simple deployment. [🔗 Project Repository](https://github.com/emcie-co/parlant)
+9. **parlant** lands as a streamlined LLM agent built to strip the friction out of crafting Large Language Model apps while staying dead simple to deploy and rock. [🔗 Project Repository](https://github.com/emcie-co/parlant)
 
-10. **magic** is an open-source AI productivity beast packing AI agents, workflow engines, instant messaging, and online collab tools all under one roof. [🔗 Project Repository](https://github.com/dtyq/magic)
+10. **magic** brings an open-source AI productivity powerhouse to the table, packing AI agents, workflow engines, IM, and online collaboration tools all under one roof. [🔗 Project Repository](https://github.com/dtyq/magic)
 
-11. **Denny Zhou**, DeepMind Chief Scientist, dropped serious gems on **Large Language Models (LLMs)** reasoning mechanics during his Stanford CS25 guest lecture, breaking down how LLMs churn out reasoning via a chain of **intermediate tokens** while geeking out over reinforcement learning fine-tuning. [▶️ Video Demo](https://www.youtube.com/watch?v=ebnX5Ur1hBk)
+11. **Denny Zhou**, Chief Scientist at DeepMind, dropped deep insights into **Large Language Models (LLMs)** reasoning mechanics during his Stanford CS25 guest lecture, pointing out that LLM reasoning ticks through rolling out a chain of **intermediate tokens** while exploring reinforcement learning fine-tuning tricks. [▶️ Video Demo](https://www.youtube.com/watch?v=ebnX5Ur1hBk)
 
-12. **Fei-Fei Li and Hinton** are locking horns over AI safety, with Fei-Fei Li obsessing over **design, governance, and alignment**, while Hinton is sweating bullets over rogue superintelligence, pushing for a blueprint to build **human-loving AI**. "Objective misgeneralization" and "instrumental convergence" are taking center stage as the two big bad boss monsters of AI risk.
+12. **Fei-Fei Li and Geoffrey Hinton** are standing on opposite sides of the fence regarding AI safety risks; Li zeroes in on **design, governance, and core values**, while Hinton panics over runaway superintelligence going rogue, pitching the need to engineer **AI that genuinely cares about humanity**. "Goal misgeneralization" and "instrumental convergence" anchor the core concepts of these looming AI hazards.
 
-13. **FormulaOne** is a savage new AI benchmark packed with 220 graph-structured dynamic programming problems that completely bricked top-tier heavyweights like GPT-5, landing them an embarrassing score of zero across the board! [FormulaOne Benchmark Overview](https://image.jiqizhixin.com/uploads/editor/656fe086-cbec-46b3-b135-a600f7a68fda/640.png) [🔗 FormulaOne Leaderboard](https://huggingface.co/spaces/double-ai/FormulaOne-Leaderboard)
+13. **FormulaOne** dropped as a brand-new AI stress test packed with 220 dynamic programming graph puzzles, completely flatlining heavy hitters like GPT-5 with a score of absolute zero right across the board! [FormulaOne](https://image.jiqizhixin.com/uploads/editor/656fe086-cbec-46b3-b135-a600f7a68fda/640.png) [🔗 FormulaOne Leaderboard](https://huggingface.co/spaces/double-ai/FormulaOne-Leaderboard)
 
-14. **Amap ST-MAC** tech uses smarts to stitch together commuter routes based on what you need while cross-pollinating local lifestyle services to deliver a frictionless, hyper-personalized travel vibe. ![Amap ST-MAC Navigation Demo](https://image.jiqizhixin.com/uploads/editor/3fbd1c8f-32ce-4283-8c09-c6baf2b73609/640.png)
+14. **Amap ST-MAC** tech flexes its muscle by plotting out hyper-smart commuter routes tailored to user needs while tying in all sorts of local life services to deliver an ultra-smooth and personalized travel experience. ![Amap ST-MAC](https://image.jiqizhixin.com/uploads/editor/3fbd1c8f-32ce-4283-8c09-c6baf2b73609/640.png)
 
-15. **Google open-sourced Gemma 3 270M**, packing tiny footprints and monster performance tailored for running right on edge devices like smartphones. ![Google Gemma 3 270M Architecture](https://image.jiqizhixin.com/uploads/editor/e092f14d-e613-4506-8847-ddbeb85982bd/640.png)
+15. **Google open-sourced Gemma 3 270M**, packing a punchy parameter count with serious muscle that runs smoothly on everyday gear like smartphones. [Image: https://image.jiqizhixin.com/uploads/editor/e092f14d-e613-4506-8847-ddbeb85982bd/640.png]
 
-16. **Auto-RCA** framework leverages AI to diagnose telecom network gremlins, rocketing diagnostic accuracy from a meh 62.54% all the way up to a beefy 91.79%. ![Auto-RCA Performance Chart](https://image.jiqizhixin.com/uploads/editor/1a79ce5a-bed6-43f8-a438-24cead877fa4/640.png)
+16. **Auto-RCA** framework leverages AI to diagnose telecom network glitches, driving diagnostic accuracy up from a shaky 62.54% all the way to 91.79%. [Image: https://image.jiqizhixin.com/uploads/editor/1a79ce5a-bed6-43f8-a438-24cead877fa4/640.png]
 
-17. **Netizens** are lobbying to flip the translation of "mental model" from the stuffy "psychological model" to the much snappier "mental model" in Chinese tech circles. ![Twitter Discussion on Mental Model Translation](https://pbs.twimg.com/media/GyhcqxyXUAA4U4R?format=jpg&name=orig)
+17. Tech enthusiasts are lobbying to translate "mental model" as "心智模型" instead of "心理模型" in Chinese contexts. [Image: https://pbs.twimg.com/media/GyhcqxyXUAA4U4R?format=jpg&name=orig]
 
-18. **Tech hiring slumps** across California are actually a messy cocktail of macro hits, including the death of the zero-interest rate party, bloated headcounts, remote work shifts, AI disruption, and tax code shifts.
+18. The tech employment slump in California stems from a tangled web of triggers, including the death of the "zero-interest-rate era," talent oversupply, remote work shifts, AI disruption, and recent tax shake-ups.
 
-19. **BigYe Chengpu** dropped a neat pro-tip on how to hijack VS Code and Cursor's built-in intranet tunneling features for quick remote debugging. ![VS Code Intranet Tunneling Trick](https://cdnv2.ruguoapp.com/Fk0gK2JJ7K_4A-9wBnc5OPR9Hq2iv3.jpg)
+19. BigYe Chengpu dropped a slick hidden gem trick for running native intranet penetration straight out of VS Code and Cursor. [Image: https://cdnv2.ruguoapp.com/Fk0gK2JJ7K_4A-9wBnc5OPR9Hq2iv3.jpg]
 
-20. **Xiaohongshu** is getting swarmed by shady accounts slinging borderline content, triggering major red flags for platform policy violations. ![Xiaohongshu Content Violation Screenshot 1](https://pbs.twimg.com/media/GyhKdvUaMAEwI_A?format=jpg&name=orig) ![Xiaohongshu Content Violation Screenshot 2](https://pbs.twimg.com/media/GyhKdvMb0AAxyG8?format=jpg&name=orig) ![Xiaohongshu Content Violation Screenshot 3](https://pbs.twimg.com/media/GyhKdyla8AA7WeA?format=jpg&name=orig) ![Xiaohongshu Content Violation Screenshot 4](https://pbs.twimg.com/media/GyhKdw1bUAAKreF?format=jpg&name=orig)
+20. Xiaohongshu recently flooded with shady accounts peddling sketchy, policy-violating soft-porn content. [Image: https://pbs.twimg.com/media/GyhKdvUaMAEwI_A?format=jpg&name=orig][Image: https://pbs.twimg.com/media/GyhKdvMb0AAxyG8?format=jpg&name=orig][Image: https://pbs.twimg.com/media/GyhKdyla8AA7WeA?format=jpg&name=orig][Image: https://pbs.twimg.com/media/GyhKdw1bUAAKreF?format=jpg&name=orig]
 
-21. **YouTube** messing around with AI video editing tools has triggered serious alarm bells regarding out-of-control tech abuse and creator copyright protection. [🔗 Video Link](https://youtu.be/86nhP8tvbLY?si=qCw8un0e85D3PVzb)
+21. YouTube's AI video-tweaking tool is sparking serious heat over fears of rampant AI abuse and copyright headaches for creators. [🔗 Video Link](https://youtu.be/86nhP8tvbLY?si=qCw8un0e85D3PVzb)
 
-22. **Humanity's superpower** that separates us from cold metal algorithms boils down to our knack for spinning and absorbing stories, paired with the raw empathy that comes right along with it. ![AI vs Human Storytelling Empathy Gap](https://pbs.twimg.com/media/GygzjpVaUAAfJsk?format=jpg&name=orig)
+22. **The human edge over AI** boils down to our superpower for spinning and absorbing stories, unlocking the raw empathy that comes with it. ![AI and Storytelling](https://pbs.twimg.com/media/GygzjpVaUAAfJsk?format=jpg&name=orig)
